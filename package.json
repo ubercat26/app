@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://AGUSTIN293.github.io/taximetro",
+  "homepage": "https://ubercat26.github.io/app",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
